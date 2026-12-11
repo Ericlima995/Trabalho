@@ -1,0 +1,27 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Meu projeto</title>
+</head>
+<body>
+<h1>!!Óla Mundo!!</h1>
+<h2>Meu segundo Site</h2>
+<h3>DEU ERRADO!!!</h3>
+<p> AAAAAAAAAAAAAAAAAAAA </p>
+<hr>
+
+<ul>
+<li>A </li>
+<li>B </li>
+<li>C </li>
+<li>D </li>
+<li>E </li>
+
+
+
+
+</ul>
+</body>
+</html>

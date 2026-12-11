@@ -1,0 +1,18 @@
+#OI{
+background-image: url("Zone_1.gif")
+;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+
+
+}
+
+#IO{
+background-image: url("Judge_Cry.gif")
+;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+

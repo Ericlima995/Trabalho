@@ -1,0 +1,222 @@
+
+header , #Title{
+font-family:Bodoni MT Condensed;
+text-align:center;
+background-color: #00000095;
+color:rgb(255, 255, 255) ;
+
+
+}
+
+
+#OI , #JP{
+background-image: url("Zone_1.gif")
+;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+padding:16px;
+
+}
+
+
+
+
+#IO{
+background-image: url("Judge_Cry.gif")
+;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+#Remake{
+background-image: url("OFF-remake.png")
+;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+#Extra{
+background-image: url("O.png")
+;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+#classic{
+background-image: url("OFF-classic.png")
+;
+background-size: cover;
+background-repeat: no-repeat;
+background-attachment: fixed;
+}
+
+
+
+
+
+
+
+
+#wing{
+ font-family :  Webdings, Arial;
+
+
+
+
+}
+
+p {
+font-size:15px;
+
+
+
+}
+section{
+
+padding:10px;
+
+}
+li {
+font-size:25px;
+text-align:center;
+padding:30px;
+color: #ffffff ;
+background-color:#000000be ;
+}
+#OI2{
+text-align:center;
+color: #ffffff;
+
+}
+video , img {
+max-width:100% ;
+margin:auto;
+
+}
+#batter{
+background-color:#99E085;
+margin:center;
+text-align:center;
+}
+#Audio{
+font-size: 26px;
+color:#1df284;
+}
+ #NAVE{
+
+padding:10px;
+background-color:#7be46660;
+}
+#NAVE2{
+
+padding:10px;
+border-bottom-color:#af82a8d5;
+background-color:#a5789f75
+ ;
+}
+#NAVE3{
+
+padding:10px;
+border-bottom-color:#ff7300ec;
+background-color:#b95c2d75
+ ;
+}
+#SongName{
+font-size: 26px;
+color:#ffffff;
+background-color:#000000;
+}
+footer, #foter{
+background-color:#000000;
+color:#ffffff;
+text-align:center;
+font-size: 26px;
+}
+#scrapped{
+background-color: #f17e0b;
+color: #000000;
+
+
+}
+#Mnome{
+background-color: #f0892235;
+color: #f72d3e;
+
+
+}
+#Jogos{
+color:#7df589;
+background-color: #00000081;
+font-size: 23px ;
+
+}
+#Voltar{
+color: red;
+
+
+}
+a:hover{
+
+  color: orange;
+  transition-duration:0.25s ;
+ 
+  
+  
+  
+  }
+  div:hover{
+background-color: rgba(255, 255, 0, 0.587);
+transition-duration:0.5s ;
+padding:2px;
+color: red;
+font-size: 18px;
+transition-delay: 1;
+}
+#Character{
+  background-color: rgba(43, 255, 0, 0.442);
+  border-radius: 20px;
+  box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.616);
+  width: 1000px;
+  padding: 10px;
+
+  margin-top: 20px;
+
+ margin-bottom: 40px;
+
+
+
+
+}
+div{
+display: inline-block;
+background-color: rgba(203, 119, 9, 0.345);
+border: 1px solid black;
+text-align: center;
+height: 155px;
+width: 155px;
+margin-left: 20px;
+margin-bottom: 20px;
+text-align: center;
+cursor: pointer;
+border-radius: 10px;
+
+}
+#OI3{
+text-align:center;
+color: #000000;
+
+}
+@media all and (max-width:540px)
+{
+nav{
+height:100%;
+
+
+}
+nav li{
+display:block;
+padding:10px;
+margin:0px;
+}
+}
